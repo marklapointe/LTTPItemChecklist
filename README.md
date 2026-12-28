@@ -1,6 +1,6 @@
 # Item Map and Checklist
 
-A mod for [Triforge](https://github.com/Lejiww/Triforge) 1.0.4 (modding API 14.4), for the original, not shuffled game.
+A mod for [Triforge](https://github.com/marklapointe/Triforge) 1.0.4 (modding API 14.4), for the original, not shuffled game.
 
 - **On the world map** (X outdoors): a mark for every heart piece, heart container, item and upgrade you can reach
   *now* with what Link has. The marks keep a steady size as you zoom. A mark leaves once you have the thing; new ones appear as items open the way.
@@ -8,7 +8,7 @@ A mod for [Triforge](https://github.com/Lejiww/Triforge) 1.0.4 (modding API 14.4
   29 items and 14 upgrades, with tabs. In reach first, then got. **Show locked items** (Enter) adds what is
   still locked and what it needs; **Hide locked items** takes it away again.
   **Hide collected items** (H, or Select on a controller) leaves only what is left to get.
-- **Your own keys**: with the [Keybind Manager](https://github.com/Ficus117/TriforgeKeybinder) mod (0.4.1 or later), both keys take
+- **Your own keys**: with the [Keybind Manager](https://github.com/marklapointe/TriforgeKeybinder) mod (0.4.1 or later), both keys take
   any key, mouse button or controller button, and you are warned when one is used twice. It is not needed.
 - **Key names** follow what you are using: T with the keyboard or mouse, LS (L3 on PlayStation) with a controller.
 - **Move the HUD** (Options > Video): the key to the marks is a part you can move. The marks stay on their places.
@@ -20,7 +20,7 @@ It only reads the game file; it never changes it.
 
 ## Install
 
-**[Download ItemMapChecklist-1.1.5.tfmod](https://github.com/Ficus117/LTTPItemChecklist/raw/main/download/ItemMapChecklist-1.1.5.tfmod)**
+**[Download ItemMapChecklist-1.1.5.tfmod](https://github.com/marklapointe/LTTPItemChecklist/raw/main/download/ItemMapChecklist-1.1.5.tfmod)**
 
 In the Triforge launcher: **My mods** > **+ Add a .tfmod** > `ItemMapChecklist-1.1.5.tfmod`, then **Install...** and
 tick a profile.
