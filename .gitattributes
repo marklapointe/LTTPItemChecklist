@@ -1,0 +1,3 @@
+# Files Git must not treat as text.
+*.png binary
+*.tfmod binary
